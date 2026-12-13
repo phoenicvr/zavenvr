@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Zaven — independent VR game developer and creator of MONKEY EARTH.">
+  <title>Zaven — VR Game Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#090b10;--panel:#10141d;--panel2:#0c1017;--line:#222b3a;--text:#edf2fa;--muted:#8995a8;--green:#a4f5c1;--cyan:#82d9f4;--violet:#b6a1ff;--mono:"DM Mono",monospace;--sans:"Space Grotesk",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#172033 0,transparent 38%),var(--bg);color:var(--text);font-family:var(--sans);min-height:100vh}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:linear-gradient(rgba(130,217,244,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(130,217,244,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1040px,calc(100% - 40px));margin:auto;position:relative}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07)}
+    .brand{font-weight:700;font-size:1.15rem;letter-spacing:-.05em}.brand span{color:var(--green)}nav{display:flex;gap:26px;color:var(--muted);font:12px var(--mono)}nav a:hover{color:var(--green)}
+    .hero{padding:112px 0 86px;display:grid;grid-template-columns:1.2fr .8fr;gap:54px;align-items:center}
+    .eyebrow{font:12px var(--mono);color:var(--green);letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
+    h1{font-size:clamp(3.5rem,9vw,6.7rem);line-height:.92;letter-spacing:-.085em;margin:22px 0 22px}h1 span{color:var(--cyan)}
+    .intro{max-width:560px;color:#aab5c6;font-size:1.08rem;line-height:1.8;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 17px;border-radius:8px;border:1px solid var(--line);font:12px var(--mono);transition:.2s}.btn.primary{background:var(--green);color:#07110c;border-color:var(--green);font-weight:500}.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
+    .terminal{border:1px solid #293448;border-radius:12px;background:rgba(12,16,23,.88);box-shadow:0 24px 90px #0008;overflow:hidden;transform:rotate(1deg)}
+    .termbar{height:42px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 14px;gap:7px;color:var(--muted);font:11px var(--mono)}.traffic{width:8px;height:8px;border-radius:50%;background:#596477}.traffic:first-child{background:#ff827c}.traffic:nth-child(2){background:#f5ca76}.traffic:nth-child(3){background:#8be0a4}.termname{margin-left:8px}
+    .termcontent{padding:22px 20px 25px;font:12px/2 var(--mono);color:#aab7c9}.prompt{color:var(--green)}.termcontent strong{color:var(--text);font-weight:500}.termcontent .cyan{color:var(--cyan)}.termcontent .violet{color:var(--violet)}.cursor{display:inline-block;width:7px;height:14px;background:var(--green);vertical-align:-2px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+    section{padding:52px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:22px}.kicker{font:11px var(--mono);color:var(--green);letter-spacing:.12em;text-transform:uppercase}.section-head h2{font-size:2rem;letter-spacing:-.06em;margin:8px 0 0}.section-head p{color:var(--muted);font:11px var(--mono)}
+    .project{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;border:1px solid #293448;border-radius:13px;padding:30px;background:linear-gradient(115deg,rgba(130,217,244,.075),transparent 58%),var(--panel);transition:border-color .2s,transform .2s}.project:hover{border-color:#55738a;transform:translateY(-3px)}
+    .project-tag{font:11px var(--mono);color:var(--green);text-transform:uppercase;letter-spacing:.1em}.project h3{font-size:2.15rem;letter-spacing:-.06em;margin:10px 0}.project p{color:#aab5c6;line-height:1.75;max-width:650px;margin:0}.arrow{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--cyan);font-size:22px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.info{padding:22px;border:1px solid var(--line);background:var(--panel2);border-radius:10px}.info .label{font:11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.info p{line-height:1.7;color:#c0cad8;margin:12px 0 0}
+    .contact{border:1px solid var(--line);border-radius:12px;background:linear-gradient(120deg,rgba(182,161,255,.08),transparent),var(--panel);padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact h2{margin:0 0 7px;letter-spacing:-.05em}.contact p{margin:0;color:var(--muted);font-size:.95rem}
+    footer{padding:34px 0 44px;color:#657185;font:11px var(--mono);display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.07);margin-top:56px}
+    .command{color:var(--cyan)}.mobile-break{display:none}
+    @media(max-width:720px){header{height:70px}nav{gap:14px;font-size:10px}.hero{grid-template-columns:1fr;padding:76px 0 48px;gap:42px}.terminal{transform:none}.about-grid{grid-template-columns:1fr}.project{padding:22px}.project h3{font-size:1.8rem}.contact{align-items:flex-start;flex-direction:column}.section-head p{display:none}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1040px)}nav{gap:10px}.brand{font-size:1rem}nav a{font-size:9px}.intro{font-size:1rem}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#" aria-label="Zaven home">zaven<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#contact">CONTACT</a></nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> INDEPENDENT CREATOR / VR DEVELOPER</div>
+          <h1 id="hero-title">Hey, I'm<br><span>Zaven.</span></h1>
+          <p class="intro">I build things, experiment with ideas, and make games. I'm a VR game developer and the creator of <strong>MONKEY EARTH</strong>.</p>
+          <div class="actions"><a class="btn primary" href="https://me.zavn.top" target="_blank" rel="noopener">EXPLORE MONKEY EARTH <span>↗</span></a><a class="btn" href="#about">MORE ABOUT ME <span>↓</span></a></div>
+        </div>
+        <div class="terminal" aria-label="Terminal-inspired introduction">
+          <div class="termbar"><i class="traffic"></i><i class="traffic"></i><i class="traffic"></i><span class="termname">zaven@zavn: ~</span></div>
+          <div class="termcontent">
+            <div><span class="prompt">zaven@zavn</span>:<span class="cyan">~</span>$ whoami</div>
+            <div><strong>Zaven</strong></div>
+            <br>
+            <div><span class="prompt">zaven@zavn</span>:<span class="cyan">~</span>$ focus --current</div>
+            <div class="violet">VR game development</div>
+            <div class="violet">Creative projects</div>
+            <div class="violet">MONKEY EARTH</div>
+            <br>
+            <div><span class="prompt">zaven@zavn</span>:<span class="cyan">~</span>$ echo $STATUS</div>
+            <div><strong>building something cool<span class="cursor"></span></strong></div>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="section-head"><div><div class="kicker">01 / FEATURED PROJECT</div><h2>What I'm building</h2></div><p>SELECTED WORK — 001</p></div>
+        <a class="project" href="https://me.zavn.top" target="_blank" rel="noopener">
+          <div><div class="project-tag">★ FEATURED PROJECT · VR</div><h3>MONKEY EARTH</h3><p>A VR game project by Zaven. Step into the world of MONKEY EARTH and check out the project on its own website.</p></div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+      <section id="about">
+        <div class="section-head"><div><div class="kicker">02 / A LITTLE ABOUT ME</div><h2>Behind the keyboard</h2></div><p>HUMAN.EXE</p></div>
+        <div class="about-grid">
+          <article class="info"><div class="label">01 — What I do</div><p>I'm Zaven, an independent creator focused on VR game development and bringing interactive ideas to life.</p></article>
+          <article class="info"><div class="label">02 — What I like building</div><p>Games, websites, experiments, and the little details that make a project feel like its own world.</p></article>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="contact"><div><h2>Want to see what I'm making?</h2><p>Take a look at MONKEY EARTH.</p></div><a class="btn primary" href="https://me.zavn.top" target="_blank" rel="noopener">VISIT MONKEY EARTH ↗</a></div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> ZAVEN</span><span>MADE WITH CURIOSITY <span class="command">/</span> ZAVN.TOP</span></footer>
+  </div>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
