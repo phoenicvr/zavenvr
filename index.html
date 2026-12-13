@@ -34,6 +34,28 @@
     @media(max-width:720px){header{height:70px}nav{gap:14px;font-size:10px}.hero{grid-template-columns:1fr;padding:76px 0 48px;gap:42px}.terminal{transform:none}.about-grid{grid-template-columns:1fr}.project{padding:22px}.project h3{font-size:1.8rem}.contact{align-items:flex-start;flex-direction:column}.section-head p{display:none}}
     @media(max-width:420px){.wrap{width:min(100% - 28px,1040px)}nav{gap:10px}.brand{font-size:1rem}nav a{font-size:9px}.intro{font-size:1rem}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+    /* Monochrome terminal redesign */
+    :root{color-scheme:dark;--bg:#000;--panel:#080808;--panel2:#050505;--line:#444;--text:#f2f2f2;--muted:#aaa;--green:#fff;--cyan:#fff;--violet:#ccc;--mono:"DM Mono",monospace;--sans:"DM Mono",monospace}
+    body{background:#000;color:#eee;font-family:var(--mono)}body:before{display:none}.wrap{max-width:900px}
+    header{height:64px;border-bottom:1px dashed #555}.brand{font:500 14px var(--mono);letter-spacing:0}.brand span{color:#fff}
+    nav{font:11px var(--mono);gap:20px;color:#aaa}nav a:hover{color:#fff;text-decoration:underline}
+    .hero{padding:78px 0 55px;display:block}.eyebrow{font:12px var(--mono);color:#bbb;letter-spacing:0;text-transform:none}.dot{width:7px;height:7px;border-radius:0;background:#fff;box-shadow:none}
+    h1{font:500 clamp(2.6rem,8vw,4.7rem)/1.1 var(--mono);letter-spacing:-.08em;margin:24px 0 18px}h1 span{color:#fff}
+    .intro{font:14px/1.9 var(--mono);color:#c4c4c4;max-width:680px}
+    .btn{border-radius:0;border:1px solid #777;background:#050505;color:#eee;font:11px var(--mono);padding:11px 14px;transition:background .15s,color .15s}
+    .btn.primary{background:#eee;color:#000;border-color:#eee}.btn:hover{transform:none;background:#fff;color:#000;border-color:#fff}
+    .terminal{margin-top:42px;max-width:620px;border:1px solid #777;border-radius:0;background:#050505;box-shadow:none;transform:none}
+    .termbar{height:34px;border-bottom:1px solid #555;color:#aaa}.traffic,.traffic:first-child,.traffic:nth-child(2),.traffic:nth-child(3){width:7px;height:7px;border-radius:0;background:#ddd}
+    .termcontent{padding:18px;font:12px/2 var(--mono);color:#ccc}.prompt,.termcontent .cyan,.termcontent .violet{color:#fff}.termcontent strong{color:#fff}.cursor{background:#fff;border-radius:0}
+    section{padding:38px 0}.section-head{display:block;margin-bottom:16px}.kicker{font:11px var(--mono);color:#aaa;letter-spacing:0}.section-head h2{font:500 20px var(--mono);letter-spacing:0;margin:10px 0}.section-head p{font:10px var(--mono);color:#888}
+    .project{border:1px solid #666;border-radius:0;padding:22px;background:#050505;box-shadow:none;transition:background .15s}.project:hover{border-color:#fff;transform:none;background:#101010}
+    .project-tag{font:11px var(--mono);color:#bbb;letter-spacing:0}.project h3{font:500 20px var(--mono);letter-spacing:0}.project p{font:12px/1.9 var(--mono);color:#bbb}.arrow{width:34px;height:34px;border:1px solid #777;border-radius:0;color:#fff}
+    .about-grid{grid-template-columns:1fr 1fr;gap:10px}.info{padding:18px;border:1px solid #555;border-radius:0;background:#050505}.info .label{font:11px var(--mono);color:#aaa;letter-spacing:0}.info p{font:12px/1.9 var(--mono);color:#ccc}
+    .contact{border:1px solid #666;border-radius:0;background:#050505;padding:22px}.contact h2{font:500 16px var(--mono);letter-spacing:0}.contact p{font:12px/1.8 var(--mono);color:#aaa}
+    footer{border-top:1px dashed #555;color:#888;font:10px var(--mono)}.command{color:#fff}
+    @media(max-width:720px){.hero{padding:58px 0 35px}.terminal{margin-top:34px}.about-grid{grid-template-columns:1fr}.section-head p{display:block}}
+
   </style>
 </head>
 <body>
@@ -45,7 +67,7 @@
     <main>
       <section class="hero" aria-labelledby="hero-title">
         <div>
-          <div class="eyebrow"><span class="dot"></span> INDEPENDENT CREATOR / VR DEVELOPER</div>
+          <div class="eyebrow"><span class="dot"></span> [ SYSTEM ] INDEPENDENT CREATOR / VR DEVELOPER</div>
           <h1 id="hero-title">Hey, I'm<br><span>Zaven.</span></h1>
           <p class="intro">I build things, experiment with ideas, and make games. I'm a VR game developer and the creator of <strong>MONKEY EARTH</strong>.</p>
           <div class="actions"><a class="btn primary" href="https://me.zavn.top" target="_blank" rel="noopener">EXPLORE MONKEY EARTH <span>↗</span></a><a class="btn" href="#about">MORE ABOUT ME <span>↓</span></a></div>
@@ -67,21 +89,21 @@
         </div>
       </section>
       <section id="work">
-        <div class="section-head"><div><div class="kicker">01 / FEATURED PROJECT</div><h2>What I'm building</h2></div><p>SELECTED WORK — 001</p></div>
+        <div class="section-head"><div><div class="kicker">01 / FEATURED PROJECT</div><h2>$ ls ./projects</h2></div><p>./projects/monkey-earth</p></div>
         <a class="project" href="https://me.zavn.top" target="_blank" rel="noopener">
           <div><div class="project-tag">★ FEATURED PROJECT · VR</div><h3>MONKEY EARTH</h3><p>A VR game project by Zaven. Step into the world of MONKEY EARTH and check out the project on its own website.</p></div>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </section>
       <section id="about">
-        <div class="section-head"><div><div class="kicker">02 / A LITTLE ABOUT ME</div><h2>Behind the keyboard</h2></div><p>HUMAN.EXE</p></div>
+        <div class="section-head"><div><div class="kicker">02 / ABOUT / PROFILE</div><h2>$ whoami</h2></div><p>USER.INFO</p></div>
         <div class="about-grid">
           <article class="info"><div class="label">01 — What I do</div><p>I'm Zaven, an independent creator focused on VR game development and bringing interactive ideas to life.</p></article>
           <article class="info"><div class="label">02 — What I like building</div><p>Games, websites, experiments, and the little details that make a project feel like its own world.</p></article>
         </div>
       </section>
       <section id="contact">
-        <div class="contact"><div><h2>Want to see what I'm making?</h2><p>Take a look at MONKEY EARTH.</p></div><a class="btn primary" href="https://me.zavn.top" target="_blank" rel="noopener">VISIT MONKEY EARTH ↗</a></div>
+        <div class="contact"><div><h2>$ open monkey-earth</h2><p>Take a look at MONKEY EARTH.</p></div><a class="btn primary" href="https://me.zavn.top" target="_blank" rel="noopener">VISIT MONKEY EARTH ↗</a></div>
       </section>
     </main>
     <footer><span>© <span id="year"></span> ZAVEN</span><span>MADE WITH CURIOSITY <span class="command">/</span> ZAVN.TOP</span></footer>
